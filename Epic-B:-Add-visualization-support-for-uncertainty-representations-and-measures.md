@@ -17,6 +17,8 @@ Currently, `probly` does not provide any native visualization utilities. Users m
 - Investigate and propose **creative visualization strategies** for:
   - Outputs with **more than 3 classes**, where standard simplex plots are not applicable
   - **High-dimensional** uncertainty structures or large datasets
+- Enable **comparison between different uncertainty representations and measures**, with meaningful and interpretable visualizations to highlight differences, strengths, and weaknesses.
+
 
 ### Constraints
 
