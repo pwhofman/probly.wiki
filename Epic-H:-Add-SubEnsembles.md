@@ -24,11 +24,9 @@ SubEnsembles are a lightweight alternative to traditional ensembles, where all e
 
 ## Constraints
 
-- The **backbone must remain fixed** and identical across all ensemble members.  
-- Each ensemble head should be **independently parameterized and trainable**, but share the same input features.  
-- Implementation must remain **computationally efficient**, avoiding unnecessary duplication of backbone parameters.  
-- Maintain compatibility with existing **model, training, and checkpoint interfaces**.  
-- Follow project standards for **testing, code style, and reproducibility**.  
-- Ensure that SubEnsemble outputs integrate smoothly with any **ensemble evaluation metrics** already available.
+- The backbone must remain fixed and identical across all ensemble members.  
+- Each ensemble head should be independently parameterized and trainable, but share the same input features.  
+- The implementation should be easily extensible to other machine learning frameworks.
+- Follow project standards for testing, code style, and reproducibility.  
 
 ---
