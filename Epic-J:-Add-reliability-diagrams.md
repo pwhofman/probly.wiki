@@ -1,5 +1,3 @@
-# Epic: Add Calibration Reliability Diagrams
-
 This epic introduces reliability diagrams for calibration evaluation. These diagrams visualize the relationship between predicted confidence and empirical accuracy, providing an intuitive way to assess model calibration quality.  
 
 ---
