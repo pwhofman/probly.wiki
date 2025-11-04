@@ -10,5 +10,7 @@ Epics:
 * [Epic G: Add temperature scaling](https://github.com/pwhofman/probly/wiki/Epic-G:-Add-temperature-scaling)
 * [Epic H: Add SubEnsembles](https://github.com/pwhofman/probly/wiki/Epic-H:-Add-SubEnsembles)
 * [Epic I: Improve Out‐of‐Distribution detection evaluation task](https://github.com/pwhofman/probly/wiki/Epic-I:-Improve-Out%E2%80%90of%E2%80%90Distribution-detection-evaluation-task)
+* [Epic J: Add reliability diagrams](https://github.com/pwhofman/probly/wiki/Epic-J:-Add-reliability-diagrams)
+* [Epic K: Add evidential classification training routine](https://github.com/pwhofman/probly/wiki/Epic-K:-Add-evidential-classification-training-routine)
 
 Stories:
