@@ -7,5 +7,8 @@ Epics:
 * [Epic D: Likelihood‐Based Models](https://github.com/pwhofman/probly/wiki/Epic-D:-Likelihood%E2%80%90Based-Models)
 * [Epic E: Improve Bayesian Neural Networks](https://github.com/pwhofman/probly/wiki/Epic-E:-Improve-Bayesian-Neural-Networks)
 * [Epic F: First‐Order Data Generator](https://github.com/pwhofman/probly/wiki/Epic-F:-First%E2%80%90Order-Data-Generator)
+* [Epic G: Add temperature scaling](https://github.com/pwhofman/probly/wiki/Epic-G:-Add-temperature-scaling)
+* [Epic H: Add SubEnsembles](https://github.com/pwhofman/probly/wiki/Epic-H:-Add-SubEnsembles)
+* [Epic I: Improve Out‐of‐Distribution detection evaluation task](https://github.com/pwhofman/probly/wiki/Epic-I:-Improve-Out%E2%80%90of%E2%80%90Distribution-detection-evaluation-task)
 
 Stories:
