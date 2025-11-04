@@ -4,7 +4,7 @@ Evidential Deep Learning predicts the $\boldsymbol{\alpha}$ parameters of a Diri
 ---
 
 ## Motivation and Context
-Evidential Deep Learning (EDL), as introduced in [(Sensoy et al., NeurIPS 2018)](https://arxiv.org/abs/1806.01768), provides a framework where networks output evidence parameters of a Dirichlet distribution, capturing both the prediction and its uncertainty.  
+Evidential Deep Learning (EDL), as introduced in (Sensoy et al., NeurIPS 2018), provides a framework where networks output evidence parameters of a Dirichlet distribution, capturing both the prediction and its uncertainty.  
 
 Integrating evidential training into our framework will allow users to easily train their models without having to think about the details of the training procedure.
 
